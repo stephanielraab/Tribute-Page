@@ -1,0 +1,63 @@
+* {
+    margin: 0 auto ;
+    background-color: #666;
+    color: #fff;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+body {
+    margin: 40px;  
+}
+
+header h1 {
+    font-size: 60px;
+    text-align: center;
+    border-bottom: 2px solid #000;
+    margin: 20px;
+}
+
+.banner img {
+    display: flex;
+    height: 500px;
+    border: 5px solid #000;
+    margin-top: 10px;
+}
+
+.descript {
+    display: flex;
+    padding: 10px;
+}
+.container_biography {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+.container_films {
+    justify-content: center;
+    margin: 10px;
+    text-align: center;
+    list-style-position: inside;
+}
+.container_films p {
+    padding: 20px;
+    color: black;
+    font-size: 30px;
+}
+
+.links-uteis {
+    padding: 20px;
+    text-align: center;
+}
+
+.links-uteis a:hover {
+  text-decoration: underline;
+}
+
+footer{
+    margin: 20px;
+    text-align: center;
+    color: #979797;
+
+}
